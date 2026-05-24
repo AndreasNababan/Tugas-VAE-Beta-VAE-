@@ -273,16 +273,6 @@ Beberapa pengembangan yang dapat dilakukan:
 
 ---
 
-# Author
-
-Kelompok 10 Generative AI
-
-- Nama Anggota 1
-- Nama Anggota 2
-- Nama Anggota 3
-
----
-
 # Referensi
 
 - https://github.com/AntixK/PyTorch-VAE
